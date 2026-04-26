@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Rekber</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-protected="true">
+    <header class="nav">
+      <a class="brand" href="dashboard.html">Rekber<span>HFM</span></a>
+      <nav>
+        <a href="form.html">Buat Transaksi</a>
+        <a href="profile.html">Profile</a>
+        <a href="admin.html">Admin</a>
+        <button id="logoutBtn" class="pill danger">Keluar</button>
+      </nav>
+    </header>
+
+    <main class="wrap">
+      <section class="glass panel">
+        <div class="topline">
+          <div>
+            <p class="mini">Dashboard</p>
+            <h2>Transaksi Saya</h2>
+          </div>
+          <a href="form.html" class="btn primary">+ Buat Rekber</a>
+        </div>
+
+        <div id="transactionList" class="list"></div>
+      </section>
+    </main>
+
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulir Rekber</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-protected="true">
+    <header class="nav">
+      <a class="brand" href="dashboard.html">Rekber<span>HFM</span></a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="profile.html">Profile</a>
+        <button id="logoutBtn" class="pill danger">Keluar</button>
+      </nav>
+    </header>
+
+    <main class="center">
+      <section class="glass card wide">
+        <h2>Formulir Rekber</h2>
+        <p class="muted">
+          Setelah disimpan, transaksi langsung masuk ke Firestore dan bisa
+          dibuka lewat kode transaksi.
+        </p>
+
+        <div class="grid">
+          <div>
+            <label>Role kamu</label>
+            <select id="myRole">
+              <option value="buyer">Saya Pembeli</option>
+              <option value="seller">Saya Penjual</option>
+            </select>
+          </div>
+          <div>
+            <label>Email lawan transaksi</label>
+            <input
+              id="partnerEmail"
+              type="email"
+              placeholder="email buyer/seller"
+            />
+          </div>
+          <div>
+            <label>Nama Barang / Akun</label>
+            <input
+              id="itemName"
+              placeholder="Contoh: Akun ML, akun FF, barang digital"
+            />
+          </div>
+          <div>
+            <label>Harga</label>
+            <input id="price" type="number" placeholder="90000" />
+          </div>
+          <div>
+            <label>Nama Penjual</label>
+            <input id="sellerName" />
+          </div>
+          <div>
+            <label>Nama Pembeli</label>
+            <input id="buyerName" />
+          </div>
+          <div>
+            <label>WhatsApp Penjual</label>
+            <input id="sellerWa" placeholder="08xxxxxxxxxx" />
+          </div>
+          <div>
+            <label>WhatsApp Pembeli</label>
+            <input id="buyerWa" placeholder="08xxxxxxxxxx" />
+          </div>
+          <div>
+            <label>Metode Pembayaran</label>
+            <select id="payment">
+              <option>DANA</option>
+              <option>OVO</option>
+              <option>GoPay</option>
+              <option>QRIS</option>
+              <option>Transfer Bank</option>
+            </select>
+          </div>
+          <div>
+            <label>Kategori</label>
+            <select id="category">
+              <option>Akun Game</option>
+              <option>Top Up Game</option>
+              <option>Barang Digital</option>
+              <option>Barang Fisik</option>
+              <option>Jasa</option>
+              <option>Voucher / Gift Card</option>
+            </select>
+          </div>
+        </div>
+
+        <button id="createTransactionBtn" class="btn primary full">
+          Buat Transaksi
+        </button>
+        <p id="message" class="message"></p>
+      </section>
+    </main>
+
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

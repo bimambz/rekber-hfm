@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Rekber HFM</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="center">
+      <section class="glass card">
+        <h2>Masuk / Daftar</h2>
+        <p class="muted">
+          Gunakan email dan password. Akun ini tersimpan di Firebase
+          Authentication.
+        </p>
+
+        <label>Email</label>
+        <input id="email" type="email" placeholder="email kamu" />
+
+        <label>Password</label>
+        <input id="password" type="password" placeholder="minimal 6 karakter" />
+
+        <div class="row">
+          <button class="btn primary" id="loginBtn">Masuk</button>
+          <button class="btn ghost" id="registerBtn">Daftar</button>
+        </div>
+
+        <p id="message" class="message"></p>
+        <a href="index.html" class="link">Kembali ke home</a>
+      </section>
+    </main>
+
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Status Transaksi</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-protected="true">
+    <header class="nav">
+      <a class="brand" href="dashboard.html">Rekber<span>HFM</span></a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="profile.html">Profile</a>
+        <button id="logoutBtn" class="pill danger">Keluar</button>
+      </nav>
+    </header>
+
+    <main class="wrap">
+      <section class="glass panel">
+        <p class="mini">Status Realtime</p>
+        <h2 id="txTitle">Transaksi</h2>
+
+        <div class="status premium-status">
+          <span></span>
+          <b id="txStatus">Memuat...</b>
+        </div>
+
+        <div class="timeline">
+          <div class="step active" id="step1">
+            <b>1</b>
+            <p>Pembayaran</p>
+          </div>
+          <div class="step" id="step2">
+            <b>2</b>
+            <p>Admin Cek</p>
+          </div>
+          <div class="step" id="step3">
+            <b>3</b>
+            <p>Seller Kirim</p>
+          </div>
+          <div class="step" id="step4">
+            <b>4</b>
+            <p>Buyer Cek</p>
+          </div>
+          <div class="step" id="step5">
+            <b>5</b>
+            <p>Selesai</p>
+          </div>
+        </div>
+
+        <div class="next-info">
+          <h3>Instruksi Berikutnya</h3>
+          <p id="nextInstruction">Memuat instruksi...</p>
+        </div>
+
+        <div id="txDetail" class="detail detail-premium"></div>
+
+        <div class="row wraprow">
+          <button id="buyerPaidBtn" class="btn ghost">
+            Pembeli: Sudah Bayar
+          </button>
+          <button id="sellerSentBtn" class="btn ghost">
+            Seller: Sudah Kirim Barang/Data
+          </button>
+          <button id="buyerDoneBtn" class="btn primary">
+            Pembeli: Konfirmasi Selesai
+          </button>
+          <a id="chatLink" class="btn ghost">Buka Chat</a>
+        </div>
+        <p id="message" class="message"></p>
+      </section>
+    </main>
+
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

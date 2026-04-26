@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat Rekber</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-protected="true">
+    <header class="nav">
+      <a class="brand" href="dashboard.html">Rekber<span>HFM</span></a>
+      <nav>
+        <a id="backTx">Status</a>
+        <a href="dashboard.html">Dashboard</a>
+        <button id="logoutBtn" class="pill danger">Keluar</button>
+      </nav>
+    </header>
+
+    <main class="center">
+      <section class="glass chat">
+        <h2>Chat Realtime</h2>
+        <p class="muted">
+          Pesan tersimpan di Firestore subcollection messages.
+        </p>
+        <div id="chatMessages" class="chatbox"></div>
+        <div class="chatinput">
+          <input id="chatText" placeholder="Tulis pesan..." />
+          <button id="sendChatBtn" class="btn primary">Kirim</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

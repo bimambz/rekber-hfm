@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Rekber</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-protected="true" data-admin="true">
+    <header class="nav">
+      <a class="brand" href="dashboard.html">Rekber<span>HFM</span></a>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <button id="logoutBtn" class="pill danger">Keluar</button>
+      </nav>
+    </header>
+
+    <main class="wrap">
+      <section class="glass panel">
+        <p class="mini">Admin Only</p>
+        <h2>Panel Admin Transaksi</h2>
+        <p class="muted">
+          Admin bisa melihat semua transaksi dan mengubah status. Akses dibatasi
+          dari Firestore Rules berdasarkan email admin.
+        </p>
+        <div id="adminList" class="list"></div>
+      </section>
+    </main>
+
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
